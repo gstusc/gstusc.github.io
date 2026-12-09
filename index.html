@@ -108,6 +108,32 @@
         </div>
     </div>
 
+    <section class="section-container reveal-on-scroll notice-board-section" id="notice-board">
+        <h2 class="section-title">Notice Board</h2>
+        <p class="section-subtitle">Official announcements and notices from GSTU Science Club.</p>
+        <div class="notice-board-controls">
+            <label class="sr-only" for="noticeSearch">Search notices by name</label>
+            <input id="noticeSearch" type="search" placeholder="Search notices by name..." autocomplete="off">
+            <span class="notice-filter-label">Sort by:</span>
+            <label class="sr-only" for="noticeYearFilter">Filter notices by year</label>
+            <select id="noticeYearFilter" aria-label="Filter notices by year">
+                <option value="all">All years</option>
+            </select>
+            <label class="sr-only" for="noticeMonthFilter">Filter notices by month</label>
+            <select id="noticeMonthFilter" aria-label="Filter notices by month">
+                <option value="all">All months</option>
+            </select>
+        </div>
+        <div class="notice-table-scroll" tabindex="0" aria-label="Notices list; scroll to see more">
+            <table class="notice-table">
+                <colgroup><col class="notice-name-column"><col class="notice-date-column"><col class="notice-view-column"></colgroup>
+                <thead><tr><th scope="col">Notice Title</th><th scope="col">Published Date</th><th scope="col">File</th></tr></thead>
+                <tbody id="noticeTableBody"><tr><td colspan="3">Loading notices...</td></tr></tbody>
+            </table>
+        </div>
+        <p class="notice-empty" id="noticeEmpty" hidden>No notices match your search.</p>
+    </section>
+
     <div class="section-container reveal-on-scroll">
         <h2 class="section-title">Our Affiliations</h2>
         <p class="section-subtitle">We are proudly affiliated with and supported by leading institutional bodies that
@@ -543,7 +569,7 @@
                     <div class="exec-card">
                         <div class="executive-square-photo"><img src="Image/no people.webp" alt="Executive Member"
                                 loading="lazy"></div>
-                        <h3>Zarin Oishi</h3>
+                        <h3>Mst. Zarin Oishi</h3>
                         <p class="exec-designation">Deputy Publicity Secretary</p>
                     </div>
 
@@ -930,6 +956,7 @@
     <script defer src="event-status.js"></script>
     <script defer src="main.js"></script>
     <script defer src="member.js"></script>
+    <script defer src="notices.js"></script>
 
 </body>
 
