@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const link = document.createElement('a');
             link.className = 'notice-view-button';
             link.href = notice.link;
-            link.textContent = 'Download';
+            link.textContent = 'View';
             link.target = '_blank';
             link.rel = 'noopener noreferrer';
             link.setAttribute('aria-label', `Download notice: ${notice.name}`);
